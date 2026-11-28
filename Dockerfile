@@ -1,4 +1,4 @@
-FROM rockylinux:8
+FROM rockylinux:9
 
 LABEL maintainer="Research Center for Open Science and data platform(RCOS) in National Institute of Informatics, Japan"
 
@@ -6,7 +6,7 @@ LABEL maintainer="Research Center for Open Science and data platform(RCOS) in Na
 COPY security:shibboleth.repo /etc/yum.repos.d/security:shibboleth.repo
 
 RUN yum -y update \
-    && yum -y install wget httpd shibboleth-3.5.0 mod_ssl \
+    && yum -y install wget httpd shibboleth-3.6.0 mod_ssl initscripts \
     && yum -y clean all
 
 COPY httpd-shibd-foreground /usr/local/bin/

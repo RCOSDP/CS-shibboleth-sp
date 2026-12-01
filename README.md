@@ -1,5 +1,5 @@
 ## Overview
-This Docker image is Apache 2.4 with Shibboleth SP 3.6.0 installed running on Rocky Linux 9.
+This Docker image is Apache 2.4 with Shibboleth SP 3.6.1 installed running on Rocky Linux 9.
 
 This image can be used as a base image overriding the configuration with local changes.
 
